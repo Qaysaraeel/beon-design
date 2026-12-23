@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.claude/settings.local.json
+# terlalu besar untuk GitHub (batas 100 MB per file), dibagikan lewat Google Drive
+*.figcraft
+*.fig

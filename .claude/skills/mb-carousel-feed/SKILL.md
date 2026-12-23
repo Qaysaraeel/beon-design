@@ -24,7 +24,7 @@ Pengguna tidak membaca laporan panjang dan minta langkah yang tidak perlu dibuan
 
 - Proyek: folder akar repo ini. Folder task: `MB/<bulan>/<nama task>/` (bulan berupa angka, contoh `MB/12/`). Isi akhirnya hanya docx dari pengguna, `konsep.md`, dan PNG slide.
 - Aset sementara: `~/Documents/ArtCraft/Agents/FigCraft/<slug-task>/`, satu-satunya tempat yang bisa dibaca FigCraft. Dibuang setelah ekspor.
-- FigCraft: tab `Mebiso Carousel Feed`. Jangan menyentuh tab lain.
+- FigCraft: file `DESIGN BEON`, halaman `MB`. Halaman `NG` dan tab lain tidak disentuh.
 - `<nama task>` sama persis dengan judul docx. Nama slide dan PNG mengikutinya.
 
 ## 1. Baca brief

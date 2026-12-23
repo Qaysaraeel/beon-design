@@ -13,7 +13,7 @@ for f in Figtree Poppins; do
   ls ~/Library/Fonts /Library/Fonts 2>/dev/null | grep -qi "$f.*italic" && ok "font $f (+italic)" || no "font $f termasuk italic (fonts.google.com)"
 done
 mkdir -p ~/Documents/ArtCraft/Agents/FigCraft && ok "folder aset FigCraft"
-for f in "Mebiso Carousel Feed" "DESIGN BEON"; do
+for f in "DESIGN BEON"; do
   [ -f "figcraft/$f.figcraft" ] || [ -f "figcraft/$f.fig" ] && ok "file $f" || echo "NANTI   taruh $f di folder figcraft/ sebelum mendesain"
 done
 if [ $kurang = 0 ]; then

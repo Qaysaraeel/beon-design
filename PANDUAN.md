@@ -27,7 +27,7 @@ Repository ini **publik**: siapa pun bisa melihat isinya. Jangan masukkan passwo
 
 ### A5. Bagikan file FigCraft
 1. Di FigCraft, buka `DESIGN BEON`, simpan (**Save As**) ke `Documents/Beon Design/figcraft/` dengan nama persis `DESIGN BEON`.
-2. Unggah ke Google Drive tim: `Mebiso Carousel Feed.figcraft` dan `DESIGN BEON.figcraft`.
+2. Unggah ke Google Drive tim: `DESIGN BEON.figcraft` (berisi halaman MB dan NG).
 3. Bagikan folder Drive itu hanya ke anggota tim.
 
 ### A6. Bagikan akses lain
@@ -50,7 +50,7 @@ Tolong pasang proyek Beon Design di laptop saya.
 5. Ulangi cek.sh sampai muncul SIAP DIPAKAI.
 ```
 
-Sesudah **SIAP DIPAKAI**, taruh file desain di `figcraft/` (B4), lalu buka folder **Beon Design** sebagai proyek baru di Claude, lalu buka kedua file di FigCraft.
+Sesudah **SIAP DIPAKAI**, taruh file desain di `figcraft/` (B4), lalu buka folder **Beon Design** sebagai proyek baru di Claude, lalu buka file itu di FigCraft.
 
 Cara manual ada di bawah (B1 sampai B8).
 
@@ -75,7 +75,7 @@ Syarat: **Mac**, akun **Claude berbayar** (untuk Claude Code), akun **ChatGPT**,
 4. Klik **Clone**.
 
 ### B4. Taruh file desain
-Taruh sendiri dua file desain tim di `Documents/Beon Design/figcraft/`. **Jangan ganti namanya.** Instalasi bisa selesai dulu tanpa file ini, tetapi mendesain butuh file ini.
+Taruh sendiri file desain tim di `Documents/Beon Design/figcraft/`. **Jangan ganti namanya.** Instalasi bisa selesai dulu tanpa file ini, tetapi mendesain butuh file ini.
 
 ### B5. Pasang font
 1. Unduh **Figtree** dan **Poppins** dari https://fonts.google.com (tombol **Get font > Download all**).
@@ -111,7 +111,7 @@ sh "$HOME/Documents/Beon Design/cek.sh"
 1. Buka **Claude desktop**, pilih tab **Code**.
 2. Pilih folder **Documents > Beon Design**.
 3. Kalau ditanya apakah folder ini dipercaya, pilih percaya.
-4. Buka **FigCraft**, lalu buka dua file di folder `figcraft`. Izinkan akses agent kalau diminta.
+4. Buka **FigCraft**, lalu buka file di folder `figcraft`. Izinkan akses agent kalau diminta.
 5. Di Claude, ketik:
 
 ```text

@@ -6,7 +6,7 @@ import xml.etree.ElementTree as ET
 PROYEK = os.path.abspath(os.path.join(os.path.realpath(__file__), *['..'] * 5))  # akar repo
 AGEN = os.path.expanduser('~/Documents/ArtCraft/Agents/FigCraft')  # satu-satunya folder yang boleh ditulis FigCraft
 CLI = '/Applications/FigCraft.app/Contents/MacOS/figcraft-cli'
-DOKUMEN = 'Mebiso Carousel Feed'
+DOKUMEN = 'DESIGN BEON'
 SINI = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -18,7 +18,7 @@ class FC:
                                stderr=subprocess.DEVNULL, text=True)
         s.i = 0
         s.rq('initialize', {'protocolVersion': '2024-11-05', 'capabilities': {}, 'clientInfo': {'name': 'claude', 'version': '1'}})
-        d = [x for x in s.cmd('doc.list', _doc=False) if x['name'].replace('Caraosel', 'Carousel') == DOKUMEN]  # tab lama masih bisa salah eja
+        d = [x for x in s.cmd('doc.list', _doc=False) if x['name'] == DOKUMEN]
         isi = []  # tab kosong bernama sama diabaikan
         for x in d:
             s.doc = x['id']
@@ -59,7 +59,7 @@ class FC:
 
     def semua(s):
         d = json.loads(s.tool('inspect_document', {'depth': 1})[0]['text'])
-        return [k for p in d['pages'] for k in p.get('children', []) if k['type'] == 'FRAME']
+        return [k for p in d['pages'] if p['name'] == 'MB' for k in p.get('children', []) if k['type'] == 'FRAME']
 
     def frame(s, nama):
         h = [k for k in s.semua() if k['name'] == nama]

@@ -26,7 +26,7 @@ Repository ini **publik**: siapa pun bisa melihat isinya. Jangan masukkan passwo
 3. Ketik username, kirim undangan.
 
 ### A5. Bagikan file FigCraft
-1. Di FigCraft, buka `DESIGN BEON`, simpan (**Save As**) ke `Documents/Beon Design/figcraft/` dengan nama persis `DESIGN BEON`.
+1. Buka `figcraft/DESIGN BEON.figcraft` di FigCraft. Pastikan halaman `MB` dan `NG` dua-duanya berisi desain, lalu `Cmd+S`.
 2. Unggah ke Google Drive tim: `DESIGN BEON.figcraft` (berisi halaman MB dan NG).
 3. Bagikan folder Drive itu hanya ke anggota tim.
 

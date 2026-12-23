@@ -45,12 +45,12 @@ Untuk yang sudah punya Claude Code. Login GitHub dulu di **GitHub Desktop** (ata
 Tolong pasang proyek Beon Design di laptop saya.
 1. Clone https://github.com/Qaysaraeel/beon-design ke ~/Documents/Beon Design.
 2. Jalankan cek.sh di folder itu, lalu pasang semua yang KURANG mengikuti PANDUAN.md.
-3. File desain FigCraft ada di Google Drive tim: pandu saya mengunduhnya ke folder figcraft/.
+3. Jangan unduh file desain FigCraft. Saya akan menaruhnya sendiri di folder figcraft/; cukup beri tahu lokasi folder itu.
 4. Kalau butuh password, login, atau klik Install, berhenti dan beri tahu saya langkahnya.
 5. Ulangi cek.sh sampai muncul SIAP DIPAKAI.
 ```
 
-Sesudah **SIAP DIPAKAI**, buka folder **Beon Design** sebagai proyek baru di Claude, lalu buka kedua file di FigCraft.
+Sesudah **SIAP DIPAKAI**, taruh file desain di `figcraft/` (B4), lalu buka folder **Beon Design** sebagai proyek baru di Claude, lalu buka kedua file di FigCraft.
 
 Cara manual ada di bawah (B1 sampai B8).
 
@@ -74,10 +74,8 @@ Syarat: **Mac**, akun **Claude berbayar** (untuk Claude Code), akun **ChatGPT**,
 3. Pada **Local Path**, pilih folder **Documents**.
 4. Klik **Clone**.
 
-### B4. Ambil file desain
-1. Unduh dua file desain (`.figcraft` / `.fig`) dari Google Drive tim.
-2. Di dalam `Documents/Beon Design`, buat folder `figcraft` kalau belum ada.
-3. Pindahkan kedua file ke situ. **Jangan ganti namanya.**
+### B4. Taruh file desain
+Taruh sendiri dua file desain tim di `Documents/Beon Design/figcraft/`. **Jangan ganti namanya.** Instalasi bisa selesai dulu tanpa file ini, tetapi mendesain butuh file ini.
 
 ### B5. Pasang font
 1. Unduh **Figtree** dan **Poppins** dari https://fonts.google.com (tombol **Get font > Download all**).

@@ -14,7 +14,7 @@ for f in Figtree Poppins; do
 done
 mkdir -p ~/Documents/ArtCraft/Agents/FigCraft && ok "folder aset FigCraft"
 for f in "Mebiso Carousel Feed" "DESIGN BEON"; do
-  [ -f "figcraft/$f.figcraft" ] || [ -f "figcraft/$f.fig" ] && ok "file $f" || no "figcraft/$f (unduh dari Google Drive tim)"
+  [ -f "figcraft/$f.figcraft" ] || [ -f "figcraft/$f.fig" ] && ok "file $f" || echo "NANTI   taruh $f di folder figcraft/ sebelum mendesain"
 done
 if [ $kurang = 0 ]; then
   for s in mb ng; do python3 -B .claude/skills/$s-carousel-feed/scripts/$s.py uji >/dev/null && ok "uji skill $s" || no "uji skill $s"; done

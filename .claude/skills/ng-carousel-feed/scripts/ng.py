@@ -9,7 +9,7 @@ mb.DOKUMEN = 'DESIGN BEON'
 
 
 def semua(s):
-    d = json.loads(s.tool('inspect_document', {'depth': 1})[0]['text'])
+    d = json.loads(s.tool('inspect_document', {'depth': 1, 'allPages': True})[0]['text'])
     return [k for p in d['pages'] if p['name'] == 'NG' for k in p.get('children', []) if k['type'] == 'FRAME']
 
 
